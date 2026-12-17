@@ -1,0 +1,1 @@
+# gateio-ichimoku-scanner
